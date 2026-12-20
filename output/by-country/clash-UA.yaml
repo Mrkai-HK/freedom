@@ -17,18 +17,18 @@ proxies:
   servername: ''
 - name: 🇺🇦 UA 02 - xiaohe
   type: vless
-  server: 46.202.30.193
+  server: 91.196.163.185
   port: 443
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: worker3.tacemor185.workers.dev
+  servername: uk1.connectsuite.org
   network: ws
   ws-opts:
-    path: /PRqCczzbfWhvkKK6
+    path: /cdn-cgi/ws
     headers:
-      Host: worker3.tacemor185.workers.dev
+      Host: uk1.connectsuite.org
 - name: 🇺🇦 UA 03 - xiaohe
   type: ss
   server: 178.94.237.9
